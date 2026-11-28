@@ -21,7 +21,7 @@ API REST em Node.js/Express (http://localhost:3000)
 O front segue o padrão MVC:
 
 src/<br>
-├── controllers/ <br>  # MotorcycleController: liga a view ao service
+├── controllers/ <br   # MotorcycleController: liga a view ao service
 ├── service/ <br>      # MotorcycleService: requisições à API (GET, POST, PUT, DELETE)
 ├── views/    <br>     # MotorcycleView: manipula o DOM e renderiza a tabela
 ├── templates/ <br>
