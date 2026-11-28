@@ -1,4 +1,4 @@
-**CRUD de Motos**
+# CRUD de Motos
 
 Aplicação web de CRUD (Create, Read, Update, Delete) para cadastro de motos, feita com TypeScript, HTML e CSS no padrão MVC, consumindo uma API REST local.
 
@@ -43,10 +43,11 @@ Ela deve ficar disponível em http://localhost:3000/motorcycles.
 2. Rodar o front
 
 bash
-# instalar as dependências
+
+# Instalar as dependências
 npm install
 
-# compilar o TypeScript
+# Compilar o TypeScript
 npx tsc
 
 Depois, sirva a pasta do projeto com um servidor local (por exemplo, a extensão Live Server do VS Code) e abra:
