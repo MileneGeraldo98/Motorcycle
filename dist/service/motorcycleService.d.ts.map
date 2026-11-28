@@ -1,0 +1,1 @@
+{"version":3,"file":"motorcycleService.d.ts","sourceRoot":"","sources":["../../src/service/motorcycleService.ts"],"names":[],"mappings":"AACA,OAAO,KAAK,EAAE,yBAAyB,EAAE,uBAAuB,EAAE,MAAM,yBAAyB,CAAC;AAElG,qBAAa,iBAAiB;IACpB,MAAM,iBAOf;IAES,cAAc,CAAC,UAAU,EAAE,yBAAyB,qBAUzD;IAEK,gBAAgB,CAAC,EAAE,EAAE,MAAM,EAAE,KAAK,EAAE,uBAAuB,qBAWhE;IAGM,gBAAgB,CAAC,EAAE,EAAE,MAAM,qBAWjC;CACJ"}
