@@ -4,15 +4,17 @@ Aplicação web de CRUD (Create, Read, Update, Delete) para cadastro de motos, f
 
 Funcionalidades
 
-Create: cadastra uma nova moto
-Read: lista todas as motos em uma tabela
-Update: edita uma moto existente; a tabela e a API são atualizadas sem recarregar a página
-Delete: exclui uma moto
-Tecnologias
-TypeScript
-HTML5 e CSS3
-Fetch API
-API REST em Node.js/Express (http://localhost:3000)
+Create: cadastra uma nova moto<br>
+Read: lista todas as motos em uma tabela<br>
+Update: edita uma moto existente; a tabela e a API são atualizadas sem recarregar a página<br>
+Delete: exclui uma moto<br>
+
+*Tecnologia**
+
+TypeScript<br>
+HTML5 e CSS3<br>
+Fetch API<br>
+API REST em Node.js/Express (http://localhost:3000) 
 
 **Estrutura do projeto**
 
