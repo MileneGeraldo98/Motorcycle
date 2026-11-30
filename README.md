@@ -36,9 +36,9 @@ src/<br>
 A API fica em um repositório/pasta separada.
 
 bash
-cd express-backend
-npm install
-npm start
+cd express-backend<br>
+npm install<br>
+npm start<br>
 
 Ela deve ficar disponível em http://localhost:3000/motorcycles.
 
@@ -60,10 +60,10 @@ http://127.0.0.1:8081/src/templates/home/home.html
 
 Método	Rota	Descrição
 
-GET	/motorcycles	Lista todas as motos
-POST	/motorcycles	Cadastra uma moto
-PUT	/motorcycles/:id	Atualiza uma moto
-DELETE	/motorcycles/:id	Remove uma moto
+GET	/motorcycles	Lista todas as motos <br>
+POST	/motorcycles	Cadastra uma moto  <br>
+PUT	/motorcycles/:id	Atualiza uma moto <br>
+DELETE	/motorcycles/:id	Remove uma moto <br>
 
 Exemplo de objeto
 
