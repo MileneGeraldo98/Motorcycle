@@ -58,12 +58,16 @@ http://127.0.0.1:8081/src/templates/home/home.html
 
 # Endpoints da API
 
-Método	Rota	Descrição
 
-GET	/motorcycles	Lista todas as motos <br>
-POST	/motorcycles	Cadastra uma moto  <br>
-PUT	/motorcycles/:id	Atualiza uma moto <br>
-DELETE	/motorcycles/:id	Remove uma moto <br>
+| Método | Rota | Descrição |
+| :----: | :--: | :-------: |
+
+| GET | `/motorcycles` | lista todas as motos |
+| POST | `/motorcycles` | Cadastra uma nova motocicleta |
+| PUT | `/motorcycles/:id` | Lista uma motocicleta |
+| DELETE | `/motorcycles/:id` | Remove uma motocicleta pelo `id` |
+
+
 
 Exemplo de objeto
 
