@@ -4,10 +4,10 @@ Aplicação web de CRUD (Create, Read, Update, Delete) para cadastro de motos, f
 
 **Funcionalidades**
 
-Create: cadastra uma nova moto<br>
-Read: lista todas as motos em uma tabela<br>
-Update: edita uma moto existente; a tabela e a API são atualizadas sem recarregar a página<br>
-Delete: exclui uma moto<br>
+Create: Cadastra uma nova moto<br>
+Read: Lista todas as motos em uma tabela<br>
+Update: Edita uma moto existente; a tabela e a API são atualizadas sem recarregar a página<br>
+Delete: Exclui uma moto<br>
 
 **Tecnologia**
 
