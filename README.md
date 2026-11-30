@@ -61,7 +61,6 @@ http://127.0.0.1:8081/src/templates/home/home.html
 
 | Método | Rota | Descrição |
 | :----: | :--: | :-------: |
-
 | GET | `/motorcycles` | lista todas as motos |
 | POST | `/motorcycles` | Cadastra uma nova motocicleta |
 | PUT | `/motorcycles/:id` | Lista uma motocicleta |
