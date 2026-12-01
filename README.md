@@ -98,9 +98,9 @@ json
 
 ## Como funciona o Update
 
-Ao clicar em Editar na tabela, a view guarda o id da moto e preenche o formulário de Update.
-Ao enviar o formulário, o controller chama o service, que faz um PUT em /motorcycles/:id.
-Quando a API responde, o controller busca a lista de novo (GET) e a view redesenha a tabela com os dados atualizados.
+1. Ao clicar em Editar na tabela, a view guarda o id da moto e preenche o formulário de Update.
+2. Ao enviar o formulário, o controller chama o service, que faz um PUT em /motorcycles/:id.
+3. Quando a API responde, o controller busca a lista de novo (GET) e a view redesenha a tabela com os dados atualizados.
 
 ![Tela Read](./Imagens/tela-read.png)
 
