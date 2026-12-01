@@ -2,23 +2,23 @@
 
 Aplicação web de CRUD (Create, Read, Update, Delete) para cadastro de motos, feita com TypeScript, HTML e CSS no padrão MVC, consumindo uma API REST local.
 
-**Funcionalidades**
+## Funcionalidade
 
 | Método | Descrição |
-| :----: | :--: | :--: |
+| :----: | :--------:|
 | CREATE | Cadastra uma nova motocicleta |
 | READ   | Lista todas as motos em uma tabela |
 | UPDATE | Edita uma motocicleta existente; a tabela e a API são atualizadas sem recarregar a página |
 | DELETE | Remove uma motocicleta |
 
-**Tecnologia**
+##Tecnologias
 
-TypeScript<br>
-HTML5 e CSS3<br>
-Fetch API<br>
-API REST em Node.js/Express (http://localhost:3000) 
-
-**Estrutura do projeto**
+- TypeScript
+- HTML5 e CSS3
+- Fetch API
+- API REST em Node.js/Express (http://localhost:3000)
+  
+## Estrutura do projeto
 
 O front segue o padrão MVC:
 
