@@ -38,11 +38,18 @@ src/<br>
 1. Subir a API
 
 A API fica em um repositório/pasta separada.
-
+```
 bash
-cd express-backend<br>
-npm install<br>
-npm start<br>
+```
+```
+cd express-backend
+```
+```
+npm install
+```
+```
+npm start
+```
 
 Ela deve ficar disponível em http://localhost:3000/motorcycles.
 
@@ -52,10 +59,14 @@ bash
 ```
 
 # Instalar as dependências
+```
 npm install
+```
 
 # Compilar o TypeScript
+```
 npx tsc
+```
 
 Depois, sirva a pasta do projeto com um servidor local (por exemplo, a extensão Live Server do VS Code) e abra:
 
