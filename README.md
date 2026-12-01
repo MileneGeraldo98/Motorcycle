@@ -2,7 +2,7 @@
 
 Aplicação web de CRUD (Create, Read, Update, Delete) para cadastro de motos, feita com TypeScript, HTML e CSS no padrão MVC, consumindo uma API REST local.
 
-## Funcionalidade
+## Funcionalidades
 
 | Método | Descrição |
 | :----: | :--------:|
@@ -47,8 +47,9 @@ npm start<br>
 Ela deve ficar disponível em http://localhost:3000/motorcycles.
 
 2. Rodar o front
-
-``` bash ```
+```
+bash
+```
 
 # Instalar as dependências
 npm install
@@ -84,7 +85,7 @@ json
 }
 ```
 
-**Como funciona o Update**
+## Como funciona o Update
 
 Ao clicar em Editar na tabela, a view guarda o id da moto e preenche o formulário de Update.
 Ao enviar o formulário, o controller chama o service, que faz um PUT em /motorcycles/:id.
