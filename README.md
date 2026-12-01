@@ -11,7 +11,7 @@ Aplicação web de CRUD (Create, Read, Update, Delete) para cadastro de motos, f
 | UPDATE | Edita uma motocicleta existente; a tabela e a API são atualizadas sem recarregar a página |
 | DELETE | Remove uma motocicleta |
 
-##Tecnologias
+## Tecnologias
 
 - TypeScript
 - HTML5 e CSS3
@@ -22,6 +22,7 @@ Aplicação web de CRUD (Create, Read, Update, Delete) para cadastro de motos, f
 
 O front segue o padrão MVC:
 
+```
 src/<br>
 ├── controllers/ <br   # MotorcycleController: liga a view ao service
 ├── service/ <br>      # MotorcycleService: requisições à API (GET, POST, PUT, DELETE)
@@ -30,8 +31,9 @@ src/<br>
 │   └── home/ <br>
 │       └── home.html <br>
 └── ...            # arquivo de entrada que inicia o controller
+```
 
-**Como rodar**
+## Como rodar
 
 1. Subir a API
 
@@ -58,7 +60,7 @@ Depois, sirva a pasta do projeto com um servidor local (por exemplo, a extensão
 
 http://127.0.0.1:8081/src/templates/home/home.html
 
-# Endpoints da API
+## Endpoints da API
 
 
 | Método | Rota | Descrição |
@@ -69,8 +71,7 @@ http://127.0.0.1:8081/src/templates/home/home.html
 | DELETE | `/motorcycles/:id` | Remove uma motocicleta pelo `id` |
 
 
-
-Exemplo de objeto
+## Exemplo de objeto
 
 json
 {
