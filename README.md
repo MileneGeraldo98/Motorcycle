@@ -48,7 +48,7 @@ Ela deve ficar disponível em http://localhost:3000/motorcycles.
 
 2. Rodar o front
 
-bash
+``` bash ```
 
 # Instalar as dependências
 npm install
@@ -73,6 +73,7 @@ http://127.0.0.1:8081/src/templates/home/home.html
 
 ## Exemplo de objeto
 
+```
 json
 {
   "id": 1,
@@ -81,6 +82,7 @@ json
   "cc": 600,
   "description": "Exemplo"
 }
+```
 
 **Como funciona o Update**
 
