@@ -102,9 +102,9 @@ Ao clicar em Editar na tabela, a view guarda o id da moto e preenche o formulár
 Ao enviar o formulário, o controller chama o service, que faz um PUT em /motorcycles/:id.
 Quando a API responde, o controller busca a lista de novo (GET) e a view redesenha a tabela com os dados atualizados.
 
-![Tela Read](./Imagens/Tela%20Read.png)
+![Tela Read](./Imagens/tela-read.png)
 
-![Tela Update](./Imagens/Tela%20Update.png)
+![Tela Update](./Imagens/tela-update.png)
 
 
 Autora
